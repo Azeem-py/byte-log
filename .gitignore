@@ -26,7 +26,6 @@ Cargo.lock.bak
 logs/
 
 # IDE and Editor configurations
-.vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
@@ -40,6 +39,6 @@ Thumbs.db
 desktop.ini
 
 # Environment variables
-.env
-.env.*
 !.env.example
+config.bat
+node_modules
